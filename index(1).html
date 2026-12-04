@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10251f">
+  <meta name="description" content="SG Travels & Bike Rentals - Car and bike rentals in Chennai and Sithalapakkam. Call or WhatsApp to book.">
+  <title>SG Travels & Bike Rentals | Chennai</title>
+  <style>
+    :root{--green:#123b2e;--green2:#1d6048;--gold:#f4bd54;--ink:#17231f;--muted:#64736c;--cream:#f7f7f1;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+    a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:var(--green);color:white;position:sticky;top:0;z-index:5;box-shadow:0 3px 15px #0002}
+    .nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-size:19px;font-weight:800;letter-spacing:.2px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:22px;font-size:14px}nav a{opacity:.92}nav a:hover{color:var(--gold)}
+    .hero{background:linear-gradient(120deg,#102d24 0%,#1e6249 100%);color:white;padding:72px 0 78px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:32px}
+    .eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+    h1{font-size:clamp(36px,6vw,62px);line-height:1.08;margin:14px 0 18px;letter-spacing:-1.5px}
+    .hero p{font-size:18px;color:#e0eee7;max-width:560px;margin:0 0 28px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:9px;font-weight:700}
+    .btn-gold{background:var(--gold);color:#17231f}.btn-outline{border:1px solid #ffffff80;color:white}
+    .hero-art{min-height:250px;border:1px solid #ffffff35;border-radius:24px;background:radial-gradient(circle at 75% 22%,#f4bd5470,transparent 28%),linear-gradient(145deg,#ffffff17,#ffffff05);display:flex;align-items:center;justify-content:center;position:relative}
+    .vehicle{font-size:clamp(90px,16vw,160px);filter:drop-shadow(0 18px 12px #0004)}.art-tag{position:absolute;bottom:18px;left:20px;background:#fff;color:var(--green);padding:8px 13px;border-radius:30px;font-size:12px;font-weight:800}
+    .trust{background:white;padding:18px 0}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center}.trust strong{display:block;color:var(--green);font-size:15px}.trust span{font-size:12px;color:var(--muted)}
+    section{padding:66px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 32px}.section-head h2{font-size:clamp(27px,4vw,38px);margin:0 0 8px;color:var(--green)}.section-head p{margin:0;color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.card{background:white;border-radius:17px;padding:25px;box-shadow:0 8px 28px #193c2b0c;border:1px solid #e8eee9}
+    .card-icon{font-size:42px}.card h3{font-size:23px;color:var(--green);margin:9px 0}.card p{color:var(--muted);margin:0 0 15px}.card ul{padding-left:20px;color:#40534a;margin:0 0 20px}.card li{margin:5px 0}
+    .rates{background:#edf3ed}.rate-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.rate{background:white;border-radius:14px;padding:19px;text-align:center;border:1px solid #e0e9e1}.rate h3{font-size:16px;margin:5px 0;color:var(--green)}.price{font-size:25px;font-weight:800;color:var(--green)}.price small{font-size:12px;font-weight:500;color:var(--muted)}
+    .note{text-align:center;color:var(--muted);font-size:13px;margin-top:18px}
+    .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.why{padding:20px;background:white;border-radius:14px}.why b{display:block;color:var(--green);margin:7px 0}.why span{font-size:14px;color:var(--muted)}
+    .contact{background:var(--green);color:white}.contact .section-head h2{color:white}.contact .section-head p{color:#d2e3d9}
+    .contact-box{max-width:720px;margin:auto;background:#ffffff12;border:1px solid #ffffff2b;border-radius:18px;padding:28px;text-align:center}.contact-box h3{font-size:24px;margin:0 0 8px}.contact-box p{color:#d2e3d9;margin:5px}.contact-box .actions{justify-content:center;margin-top:20px}
+    footer{background:#0b211a;color:#c7d7ce;padding:22px 0;font-size:13px;text-align:center}
+    .float{position:fixed;right:17px;bottom:18px;background:#20b85a;color:white;border-radius:50px;padding:13px 17px;font-weight:800;box-shadow:0 5px 20px #0003;z-index:8}
+    @media(max-width:760px){.nav{padding:12px 0;align-items:flex-start;flex-direction:column}.nav nav{width:100%;overflow:auto;gap:17px;padding-bottom:4px}.hero{padding:48px 0}.hero-grid{grid-template-columns:1fr}.hero-art{min-height:180px}.cards{grid-template-columns:1fr}.rate-grid{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:1fr}.trust-grid{grid-template-columns:1fr;gap:10px}.trust-grid>div{padding:5px}}
+    @media(max-width:390px){.rate-grid{grid-template-columns:1fr 1fr}.brand{font-size:17px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">SG <span>TRAVELS</span> & BIKE RENTALS</a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#rentals">Rentals</a><a href="#rates">Bike Rates</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Your ride. Your journey.</div>
+        <h1>Travel easy.<br>Ride freely.</h1>
+        <p>Car travels and bike rentals in Chennai. Book your next trip or two-wheeler with SG Travels & Bike Rentals.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="https://wa.me/918940122450?text=Hello%20SG%20Travels%2C%20I%20want%20to%20book%20a%20vehicle.">WhatsApp Booking</a>
+          <a class="btn btn-outline" href="tel:+918940122450">Call 89401 22450</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Car and bike rental illustration">
+        <div class="vehicle">🚙 🛵</div>
+        <div class="art-tag">CAR • BIKE • RENTALS</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap trust-grid">
+      <div><strong>Car & Bike Rentals</strong><span>Options for your travel needs</span></div>
+      <div><strong>Chennai Service</strong><span>Sithalapakkam and nearby areas</span></div>
+      <div><strong>Easy Booking</strong><span>Call or WhatsApp us</span></div>
+    </div>
+  </div>
+
+  <section id="rentals">
+    <div class="wrap">
+      <div class="section-head"><h2>Our Rental Services</h2><p>Choose the vehicle you need and contact us to check availability.</p></div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">🚙</div>
+          <h3>Car Travels</h3>
+          <p>Comfortable travel for family trips, local travel and outstation journeys.</p>
+          <ul><li>Maruti Ertiga – 6+1 seating</li><li>Swift – 4+1 seating</li><li>Pickup and trip details can be discussed while booking</li></ul>
+          <a class="btn btn-gold" href="https://wa.me/918940122450?text=Hello%2C%20I%20need%20a%20car%20for%20travel.">Enquire for a Car</a>
+        </article>
+        <article class="card">
+          <div class="card-icon">🏍️</div>
+          <h3>Bike Rentals</h3>
+          <p>Two-wheeler rental options for daily use and personal travel.</p>
+          <ul><li>Scooters and regular bikes</li><li>150cc and premium bike options</li><li>Daily rental plans</li></ul>
+          <a class="btn btn-gold" href="https://wa.me/918940122450?text=Hello%2C%20I%20need%20a%20bike%20for%20rent.">Enquire for a Bike</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="rates" id="rates">
+    <div class="wrap">
+      <div class="section-head"><h2>Bike Rental Starting Rates</h2><p>Daily rental prices by vehicle category.</p></div>
+      <div class="rate-grid">
+        <div class="rate"><div class="card-icon">🛵</div><h3>Scooters</h3><div class="price">₹599 <small>/ day</small></div></div>
+        <div class="rate"><div class="card-icon">🏍️</div><h3>Regular Bikes</h3><div class="price">₹699 <small>/ day</small></div></div>
+        <div class="rate"><div class="card-icon">⚡</div><h3>150cc Bikes</h3><div class="price">₹999 <small>/ day</small></div></div>
+        <div class="rate"><div class="card-icon">🏁</div><h3>Premium Bikes</h3><div class="price">₹1,499 <small>/ day</small></div></div>
+      </div>
+      <p class="note">Deposit, daily kilometre limit, extra-kilometre charges and vehicle availability will be confirmed during booking. Rates may vary by model.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head"><h2>Why Choose SG?</h2><p>Simple booking support for your everyday travel.</p></div>
+      <div class="why-grid">
+        <div class="why"><div class="card-icon">📲</div><b>Quick Enquiry</b><span>Contact us directly by phone or WhatsApp.</span></div>
+        <div class="why"><div class="card-icon">📍</div><b>Local Service</b><span>Based in Sithalapakkam, Chennai.</span></div>
+        <div class="why"><div class="card-icon">🚗</div><b>More Choices</b><span>Car travel and two-wheeler rental services in one place.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="section-head"><h2>Book Your Vehicle</h2><p>Tell us your travel date, pickup location and vehicle requirement.</p></div>
+      <div class="contact-box">
+        <h3>SG Travels & Bike Rentals</h3>
+        <p><strong>Call:</strong> <a href="tel:+918940122450">89401 22450</a></p>
+        <p><strong>Address:</strong> 326, First Floor, TNHB, Sithalapakkam – 600126, Chennai</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="https://wa.me/918940122450?text=Hello%20SG%20Travels%20%26%20Bike%20Rentals%2C%20please%20share%20vehicle%20availability.">Chat on WhatsApp</a>
+          <a class="btn btn-outline" href="tel:+918940122450">Call Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© 2026 SG Travels & Bike Rentals · Chennai, Tamil Nadu</footer>
+<a class="float" href="https://wa.me/918940122450?text=Hello%20SG%20Travels%2C%20I%20want%20to%20book.">WhatsApp</a>
+</body>
+</html>
